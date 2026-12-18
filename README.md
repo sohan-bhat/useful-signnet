@@ -5,7 +5,8 @@ USEFUL upsampling, Nguyen et al. 2024, tested on SignNet, a NumPy CNN, with GTSR
 ## Install
 
 ```sh
-uv venv --python /opt/anaconda3/bin/python .venv
+git clone https://github.com/sohan-bhat/signnet ../signnet   # GTSRB from kaggle.com/datasets/meowmeowmeowmeowmeow/gtsrb-german-traffic-sign into ../signnet/data
+uv venv --python 3.10 .venv
 uv pip install --python .venv/bin/python numpy==1.26.4 pillow==11.0.0 pandas==2.2.3
 git clone https://github.com/BigML-CS-UCLA/TADA.git tada
 .venv/bin/python -m useful.prep

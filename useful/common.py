@@ -15,7 +15,7 @@ from layers import Conv, Dense, Flatten, MaxPool, ReLU  # noqa: E402
 from losses import Softmax_CrossEntropy  # noqa: E402
 from network import Network  # noqa: E402
 
-GTSRB = Path("/Users/sohanb/code/projects/signnet/data")
+GTSRB = Path(os.environ.get("USEFUL_GTSRB", ROOT.parent / "signnet" / "data"))
 CACHE = ROOT / "data" / "gtsrb32.npz"
 RUNS = ROOT / "runs"
 RESULTS = ROOT / "results"
