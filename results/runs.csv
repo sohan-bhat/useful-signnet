@@ -1,0 +1,2 @@
+run,method,seed,sep_epoch,epochs,done,n_train,n_extra,final_acc,best_acc,best_epoch
+base_s0,base,0,,12,0,39209,0,79.9367,79.9367,12
