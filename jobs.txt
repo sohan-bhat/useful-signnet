@@ -1,3 +1,13 @@
+# method seed sep_epoch, runs in this order
 base 0
+useful 0 6
+useful 0 4
+useful 0 8
 base 1
+useful 1 6
+useful 1 4
+useful 1 8
 base 2
+useful 2 6
+useful 2 4
+useful 2 8
