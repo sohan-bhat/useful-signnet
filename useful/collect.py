@@ -17,7 +17,7 @@ def _read(path):
 def _write(rows, fields, name):
     C.RESULTS.mkdir(exist_ok=True)
     path = C.RESULTS / name
-    tmp = str(path) + ".tmp"
+    tmp = f"{path}.{os.getpid()}.tmp"
     with open(tmp, "w", newline="") as f:
         w = csv.DictWriter(f, fieldnames=fields)
         w.writeheader()
