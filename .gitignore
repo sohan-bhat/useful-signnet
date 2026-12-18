@@ -1,0 +1,10 @@
+.venv/
+tada/
+data/
+runs/
+__pycache__/
+*.npz
+*.npy
+*.pkl
+*.log
+.DS_Store
