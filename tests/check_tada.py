@@ -34,6 +34,10 @@ def main(seed, sep):
         up, _ = select_by_clustering(args, sd, len(ytr), torch.tensor(st["gn"], dtype=torch.float32), False)
     a, b = set(extra.tolist()), set(int(i) for i in up)
     print("seed", seed, "sep", sep, "port", len(a), "tada", len(b), "both", len(a & b), "diff", len(a ^ b))
+    for c in range(C.N_CLASSES):
+        i = set(np.where(ytr == c)[0].tolist())
+        if (a ^ b) & i:
+            print("class", c, "n", len(i), "port", len(a & i), "tada", len(b & i), "diff", len((a ^ b) & i))
 
 
 if __name__ == "__main__":
