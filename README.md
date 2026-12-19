@@ -22,3 +22,5 @@ touch runs/STOP                        # stop after the current epoch, ./run.sh 
 /opt/anaconda3/bin/python -m tests.test_port
 /opt/anaconda3/bin/python -m tests.check_tada 0 6
 ```
+
+Built by [Sohan Bhat](https://sohanbhat.me/).
